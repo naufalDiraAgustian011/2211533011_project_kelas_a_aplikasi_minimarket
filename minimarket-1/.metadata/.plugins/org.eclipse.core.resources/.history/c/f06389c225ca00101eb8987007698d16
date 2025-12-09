@@ -1,0 +1,5 @@
+package minimarket.dao;
+
+public class UserDao {
+
+}

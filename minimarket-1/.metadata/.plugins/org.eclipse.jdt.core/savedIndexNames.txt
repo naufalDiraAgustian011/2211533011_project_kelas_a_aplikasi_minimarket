@@ -1,0 +1,5 @@
+INDEX VERSION 1.131+D:\Pratikum PBO\minimarket-1\.metadata\.plugins\org.eclipse.jdt.core
+3436960231.index
+1865797976.index
+2137902382.index
+4010996681.index
